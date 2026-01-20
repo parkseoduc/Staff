@@ -1,0 +1,143 @@
+🎯 MỤC TIÊU TRANG STAFF (TEACHER)
+
+Trang Staff (Teacher Dashboard) cho phép giáo viên:
+
+Quản lý cuộc thi
+
+Đánh giá bài dự thi của sinh viên
+
+Quản lý giải thưởng
+
+Quản lý triển lãm
+
+Theo dõi và chọn các tác phẩm xuất sắc gửi đi triển lãm
+
+🧠 PROMPT TỔNG QUÁT (DÙNG CHO AI THIẾT KẾ / UI / WEB)
+Prompt tiếng Việt (chuẩn, chi tiết)
+
+Thiết kế trang Staff (Teacher) Dashboard cho website Institute of Fine Arts.
+Giao diện hiện đại, dễ sử dụng, bố cục rõ ràng, phù hợp cho giáo viên quản lý cuộc thi mỹ thuật và animation.
+
+Trang bao gồm menu bên trái (sidebar) và khu vực nội dung chính (main content).
+
+Các chức năng chính:
+
+1. Quản lý sinh viên
+
+Xem danh sách sinh viên
+
+Xem chi tiết thông tin cá nhân và thông tin nhập học
+
+Tìm kiếm sinh viên theo tên / mã sinh viên
+
+2. Quản lý cuộc thi
+
+Thêm / sửa / xóa / tìm kiếm cuộc thi
+
+Thông tin cuộc thi gồm:
+
+Tên cuộc thi
+
+Ngày bắt đầu – ngày kết thúc
+
+Điều kiện tham gia
+
+Chi tiết giải thưởng
+
+3. Đánh giá bài dự thi (Postings)
+
+Xem danh sách bài dự thi của sinh viên
+
+Hiển thị:
+
+Ảnh (painting / design)
+
+Tên sinh viên
+
+Cuộc thi tham gia
+
+Ngày nộp bài
+
+Mô tả, thơ, trích dẫn đi kèm
+
+Cho phép giáo viên:
+
+Chấm điểm: Best / Better / Good / Moderate / Normal / Disqualified
+
+Tự động đánh dấu Disqualified nếu nộp sau ngày kết thúc
+
+Nhập nhận xét:
+
+Điểm mạnh
+
+Điểm yếu
+
+Hướng cải thiện
+
+4. Quản lý giải thưởng
+
+Thêm / sửa / xóa / xem giải thưởng
+
+Ghi nhận:
+
+Sinh viên được trao giải
+
+Cuộc thi tương ứng
+
+Ghi chú, nhận xét
+
+5. Quản lý triển lãm
+
+Thêm / sửa / xóa / xem triển lãm sắp diễn ra
+
+Thông tin gồm:
+
+Tên triển lãm
+
+Địa điểm
+
+Thời gian
+
+Chọn các bài đạt Best để gửi triển lãm
+
+Quản lý tác phẩm gửi triển lãm:
+
+Giá niêm yết
+
+Trạng thái bán (chưa bán / đã bán)
+
+Giá bán thực tế
+
+Thông tin khách hàng mua tranh
+
+Trạng thái thanh toán cho sinh viên
+
+Yêu cầu giao diện:
+
+Responsive (desktop ưu tiên)
+
+Bảng dữ liệu rõ ràng (table)
+
+Có nút hành động: View / Add / Edit / Delete
+
+Màu sắc nghệ thuật, nhẹ nhàng, phù hợp lĩnh vực mỹ thuật
+
+Có thông báo trạng thái (success / warning / error)
+
+🌐 PROMPT NGẮN (DÙNG CHO AI SINH CODE / UI NHANH)
+
+Create a Staff (Teacher) Dashboard for an art institute competition system.
+The staff can manage competitions, evaluate student artwork, assign marks and remarks, manage awards, exhibitions, and select best paintings for exhibitions.
+The UI should include sidebar navigation, tables for listings, image previews, rating options (Best, Better, Good, Moderate, Normal, Disqualified), and forms for CRUD operations.
+Responsive, clean, artistic design.
+
+🧩 GỢI Ý CẤU TRÚC MENU STAFF
+Dashboard
+Students
+Competitions
+Submissions (Postings)
+Evaluation
+Awards
+Exhibitions
+Exhibited Paintings
+Logout
